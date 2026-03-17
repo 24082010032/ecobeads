@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>EcoBeads</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial, sans-serif;
+background:#f5f5f5;
+line-height:1.6;
+}
+
+/* NAVBAR */
+
+nav{
+background:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 60px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+position:sticky;
+top:0;
+}
+
+.nav-logo img{
+height:45px;
+}
+
+.menu a{
+margin-left:25px;
+text-decoration:none;
+color:#333;
+font-weight:500;
+transition:0.3s;
+}
+
+.menu a:hover{
+color:#3c7a4c;
+}
+
+/* HERO */
+
+.hero{
+background:linear-gradient(120deg,#3c7a4c,#6fbf73);
+color:white;
+text-align:center;
+padding:140px 20px;
+}
+
+.hero-logo{
+width:700px;
+max-width:95%;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:24px;
+opacity:0.9;
+}
+
+/* SECTION */
+
+.container{
+padding:70px 100px;
+}
+
+.container h2{
+margin-bottom:20px;
+color:#333;
+}
+
+/* ABOUT */
+
+.box{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+margin-bottom:40px;
+}
+
+/* PRODUCT */
+
+.cards{
+display:flex;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+flex:1;
+min-width:250px;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card h3{
+color:#3c7a4c;
+margin-bottom:10px;
+}
+
+/* TEAM */
+
+.team{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.container{
+padding:50px 30px;
+}
+
+.cards{
+flex-direction:column;
+}
+
+.hero-logo{
+width:400px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="nav-logo">
+<img src="logo.png">
+</div>
+
+<div class="menu">
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Product</a>
+<a href="#">Team</a>
+<a href="#">Contact</a>
+</div>
+
+</nav>
+
+<section class="hero">
+
+<img src="logo.png" class="hero-logo">
+
+<p>Turning Plastic Into Beauty</p>
+
+</section>
+
+<section class="container">
+
+<h2>Tentang Kami</h2>
+
+<div class="box">
+EcoBeads adalah brand aksesoris ramah lingkungan yang memanfaatkan limbah botol plastik menjadi gelang kristal handmade yang unik dan memiliki nilai estetika tinggi.
+</div>
+
+<h2>Produk Kami</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Eco Bracelet</h3>
+<p>Gelang handmade dari plastik daur ulang yang dibentuk menjadi manik-manik kristal.</p>
+</div>
+
+<div class="card">
+<h3>Eco Necklace</h3>
+<p>Aksesoris kalung unik dari bahan plastik yang didaur ulang.</p>
+</div>
+
+<div class="card">
+<h3>Eco Keychain</h3>
+<p>Gantungan kunci ramah lingkungan dari bahan plastik bekas.</p>
+</div>
+
+</div>
+
+<h2>Tim Perusahaan</h2>
+
+<div class="team">
+
+CEO : Divalisa Fitriyanti<br><br>
+COO : Nur Aini<br><br>
+CMO : Diva Ashala<br><br>
+CTO : Adinda Citra Maylani
+
+</div>
+
+</section>
+
+<footer>
+© 2026 EcoBeads
+</footer>
+
+</body>
+</html>
